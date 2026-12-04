@@ -5,10 +5,23 @@ export const HTML_WRAPPER = (content: string) => `<!DOCTYPE html>
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<title>mcproxy.dev</title>
 		<meta name="description" content="Proxy and Cache for common Mojang/Minecraft API endpoints, powered by Cloudflare Workers">
-		<link rel="preconnect" href="https://fonts.googleapis.com">
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
 		<style>
+			@font-face {
+				font-family: 'Roboto';
+				font-style: normal;
+				font-weight: 400;
+				font-display: swap;
+				src: url('/fonts/roboto-latin-400-normal.woff2') format('woff2');
+			}
+
+			@font-face {
+				font-family: 'Roboto';
+				font-style: normal;
+				font-weight: 700;
+				font-display: swap;
+				src: url('/fonts/roboto-latin-700-normal.woff2') format('woff2');
+			}
+
 			body {
 				font-family: 'Roboto', sans-serif;
 				background: #f9f9f9;
