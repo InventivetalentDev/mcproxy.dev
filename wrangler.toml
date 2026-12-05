@@ -4,6 +4,10 @@ main = "src/index.ts"
 compatibility_date = "2026-08-20"
 compatibility_flags = ["nodejs_compat"]
 
+# Static files, served without invoking this Worker. Paths without a file here go to the Worker.
+[assets]
+directory = "./public"
+
 # Workers Caching. A cache hit is answered by Cloudflare without invoking this Worker at all,
 # so it costs no KV reads and no CPU, and concurrent misses for one key are collapsed into a
 # single invocation. Responses opt in through their Cache-Control headers (see src/response.ts).
